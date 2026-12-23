@@ -49,7 +49,6 @@ python3 -m py_compile mosse_notes.py export_mosse_notes.py plot_mosse_notes.py v
 python3 export_mosse_notes.py
 python3 validate_mosse_exports.py
 python3 plot_mosse_notes.py
-shasum -a 256 -c SHA256SUMS.txt
 
 ### Archive Record (`mosse-notes-v1.0.0`)
 - **GitHub Release:** https://github.com/surajsteller5-afk/janus-mosse-notes-py/releases/tag/mosse-notes-v1.0.0
