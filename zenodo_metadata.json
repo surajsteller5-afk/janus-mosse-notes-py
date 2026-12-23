@@ -1,0 +1,22 @@
+{
+  "title": "Janus MoSSe Biaxial Strain Sweep and +2% Spinor Audit Bundle (notes_py)",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-23",
+  "creators": [
+    {
+      "name": "KC, Suraj",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "description": "Audited non-LaTeX Python notes, JSON/CSV exports, validation and plotting scripts, 200-DPI diagnostic figure, and SHA-256 checksums for monolayer Janus MoSSe under -2% to +2% biaxial strain and +2% plane-wave spinor checks.",
+  "keywords": [
+    "Janus MoSSe",
+    "biaxial strain",
+    "Rashba spin-orbit coupling",
+    "spinor expectation values",
+    "reproducibility",
+    "DFT audit"
+  ],
+  "license": "CC-BY-4.0",
+  "notes": "Covers the 8 verified files listed in SHA256SUMS.txt. Excludes ~/janus_mosse/pseudo_scalar/ (read-only) and ~/RuO2_Spintronics (HOLD)."
+}

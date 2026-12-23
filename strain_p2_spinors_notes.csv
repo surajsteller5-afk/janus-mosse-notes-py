@@ -1,0 +1,13 @@
+file,region,band,sx,sy,sz,s_xy,regime
+wfc1.dat,Gamma,35,-0.469,-0.2199,-0.8485,0.5179,gauge-dependent subspace
+wfc1.dat,Gamma,36,0.469,0.2199,0.8485,0.5179,gauge-dependent subspace
+wfc2.dat,near Gamma,35,0.4983,-0.8631,-0.0,0.9966,opposite-spin in-plane branch
+wfc2.dat,near Gamma,36,-0.4983,0.8631,0.0,0.9966,opposite-spin in-plane branch
+wfc3.dat,near Gamma,35,0.4983,-0.8631,-0.0,0.9966,opposite-spin in-plane branch
+wfc3.dat,near Gamma,36,-0.4983,0.8631,0.0,0.9966,opposite-spin in-plane branch
+wfc101.dat,K,35,-0.0,-0.0,-0.9948,0.0,out-of-plane valley
+wfc101.dat,K,36,0.0,0.0,1.0,0.0,out-of-plane valley
+wfc159.dat,near Gamma,35,0.8631,-0.4983,-0.0019,0.9966,in-plane rotated branch
+wfc159.dat,near Gamma,36,-0.8631,0.4983,0.0019,0.9966,in-plane rotated branch
+wfc221.dat,Gamma,35,0.3924,-0.1743,-0.8962,0.4294,gauge-dependent subspace
+wfc221.dat,Gamma,36,-0.3924,0.1743,0.8962,0.4294,gauge-dependent subspace
