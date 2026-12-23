@@ -54,6 +54,6 @@ shasum -a 256 -c SHA256SUMS.txt
 ### Archive Record (`mosse-notes-v1.0.0`)
 - **GitHub Release:** https://github.com/surajsteller5-afk/janus-mosse-notes-py/releases/tag/mosse-notes-v1.0.0
 - **Tag / Commit:** `mosse-notes-v1.0.0` (`cc0bd78e...` -> `baab9e3b...`, `HEAD` at `36f73ae`)
-- **Zenodo DOI:** `10.5281/zenodo.<PENDING>` (URL: `https://doi.org/10.5281/zenodo.<PENDING>`)
+- **Zenodo DOI:** `10.5281/zenodo.XXXXXXX` (URL: `https://doi.org/10.5281/zenodo.XXXXXXX`)
 - **License / Date:** CC-BY-4.0, 2026-12-23
 - **Integrity:** Verified via `SHA256SUMS.txt` (8 core artifacts)
